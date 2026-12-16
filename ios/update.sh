@@ -19,22 +19,25 @@ set -Eeuo pipefail
 # along with this program. If not, see http://www.gnu.org/licenses/.
 #
 
-# By having this script in the Swift package, we can run protoc without
-# passing -skipPackagePluginValidation to xcodebuild.
+# Generates the Swift code with protoc and protoc-gen-swift built from the swift-protobuf
+# version pinned in Package.resolved. Nothing needs to be installed, and the output only
+# changes when that pin changes.
 
-PROTOC_FALLBACK_PATH="/opt/homebrew/bin/protoc"
+cd "$(dirname "${BASH_SOURCE[0]}")"
 
-# Logic to find or install protoc
-if command -v protoc >/dev/null 2>&1; then
-    PROTOC_CMD=$(command -v protoc)
-elif [ -x "$PROTOC_FALLBACK_PATH" ]; then
-    PROTOC_CMD="$PROTOC_FALLBACK_PATH"
-else
-    echo "protoc not found"
-    exit 1
-fi
+# Fail instead of silently picking another version if Package.resolved is out of date.
+SWIFT_BUILD=(swift build --package-path .. --only-use-versions-from-resolved-file)
 
-echo "Using protoc at: $PROTOC_CMD"
+"${SWIFT_BUILD[@]}" --product protoc
+"${SWIFT_BUILD[@]}" --product protoc-gen-swift
+BIN_PATH=$("${SWIFT_BUILD[@]}" --show-bin-path)
 
-# Run protoc
-"$PROTOC_CMD" --swift_opt=Visibility=Public --swift_opt=UseAccessLevelOnImports=true --swift_out=. *.proto
+"$BIN_PATH/protoc" --version
+"$BIN_PATH/protoc-gen-swift" --version
+
+"$BIN_PATH/protoc" \
+    --plugin=protoc-gen-swift="$BIN_PATH/protoc-gen-swift" \
+    --swift_opt=Visibility=Public \
+    --swift_opt=UseAccessLevelOnImports=true \
+    --swift_out=. \
+    *.proto
