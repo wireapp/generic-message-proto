@@ -862,7 +862,7 @@ nonisolated extension Proteus_QualifiedNewOtrMessage: SwiftProtobuf.Message, Swi
         var hadOneofValue = false
         if let current = self.clientMismatchStrategy {
           hadOneofValue = true
-          if case .reportAll(let m) = current {v = m}
+          if case .reportAll(let m) = current {v = m; self.clientMismatchStrategy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -875,7 +875,7 @@ nonisolated extension Proteus_QualifiedNewOtrMessage: SwiftProtobuf.Message, Swi
         var hadOneofValue = false
         if let current = self.clientMismatchStrategy {
           hadOneofValue = true
-          if case .ignoreAll(let m) = current {v = m}
+          if case .ignoreAll(let m) = current {v = m; self.clientMismatchStrategy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -888,7 +888,7 @@ nonisolated extension Proteus_QualifiedNewOtrMessage: SwiftProtobuf.Message, Swi
         var hadOneofValue = false
         if let current = self.clientMismatchStrategy {
           hadOneofValue = true
-          if case .reportOnly(let m) = current {v = m}
+          if case .reportOnly(let m) = current {v = m; self.clientMismatchStrategy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -901,7 +901,7 @@ nonisolated extension Proteus_QualifiedNewOtrMessage: SwiftProtobuf.Message, Swi
         var hadOneofValue = false
         if let current = self.clientMismatchStrategy {
           hadOneofValue = true
-          if case .ignoreOnly(let m) = current {v = m}
+          if case .ignoreOnly(let m) = current {v = m; self.clientMismatchStrategy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
