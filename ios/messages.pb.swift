@@ -2993,7 +2993,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .text(let m) = current {v = m}
+          if case .text(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3006,7 +3006,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .image(let m) = current {v = m}
+          if case .image(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3019,7 +3019,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .knock(let m) = current {v = m}
+          if case .knock(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3032,7 +3032,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .lastRead(let m) = current {v = m}
+          if case .lastRead(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3045,7 +3045,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .cleared(let m) = current {v = m}
+          if case .cleared(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3058,7 +3058,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .external(let m) = current {v = m}
+          if case .external(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3079,7 +3079,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .calling(let m) = current {v = m}
+          if case .calling(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3092,7 +3092,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .asset(let m) = current {v = m}
+          if case .asset(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3105,7 +3105,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .hidden(let m) = current {v = m}
+          if case .hidden(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3118,7 +3118,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .location(let m) = current {v = m}
+          if case .location(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3131,7 +3131,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .deleted(let m) = current {v = m}
+          if case .deleted(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3144,7 +3144,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .edited(let m) = current {v = m}
+          if case .edited(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3157,7 +3157,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .confirmation(let m) = current {v = m}
+          if case .confirmation(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3170,7 +3170,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .reaction(let m) = current {v = m}
+          if case .reaction(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3183,7 +3183,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .ephemeral(let m) = current {v = m}
+          if case .ephemeral(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3196,7 +3196,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .availability(let m) = current {v = m}
+          if case .availability(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3209,7 +3209,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .composite(let m) = current {v = m}
+          if case .composite(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3222,7 +3222,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .buttonAction(let m) = current {v = m}
+          if case .buttonAction(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3235,7 +3235,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .buttonActionConfirmation(let m) = current {v = m}
+          if case .buttonActionConfirmation(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3248,7 +3248,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .dataTransfer(let m) = current {v = m}
+          if case .dataTransfer(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3261,7 +3261,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .inCallEmoji(let m) = current {v = m}
+          if case .inCallEmoji(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3275,7 +3275,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .inCallHandRaise(let m) = current {v = m}
+          if case .inCallHandRaise(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3288,7 +3288,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .multipart(let m) = current {v = m}
+          if case .multipart(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3301,7 +3301,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .historyClientAvailable(let m) = current {v = m}
+          if case .historyClientAvailable(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3314,7 +3314,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .historyClientRequest(let m) = current {v = m}
+          if case .historyClientRequest(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3327,7 +3327,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .historyClientResponse(let m) = current {v = m}
+          if case .historyClientResponse(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3340,7 +3340,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .poll(let m) = current {v = m}
+          if case .poll(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3353,7 +3353,7 @@ nonisolated extension GenericMessage: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .pollVote(let m) = current {v = m}
+          if case .pollVote(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3679,7 +3679,7 @@ nonisolated extension Composite.Item: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .text(let m) = current {v = m}
+          if case .text(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3692,7 +3692,7 @@ nonisolated extension Composite.Item: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .button(let m) = current {v = m}
+          if case .button(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -4079,7 +4079,7 @@ nonisolated extension Ephemeral: SwiftProtobuf.Message, SwiftProtobuf._MessageIm
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .text(let m) = current {v = m}
+          if case .text(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -4092,7 +4092,7 @@ nonisolated extension Ephemeral: SwiftProtobuf.Message, SwiftProtobuf._MessageIm
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .image(let m) = current {v = m}
+          if case .image(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -4105,7 +4105,7 @@ nonisolated extension Ephemeral: SwiftProtobuf.Message, SwiftProtobuf._MessageIm
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .knock(let m) = current {v = m}
+          if case .knock(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -4118,7 +4118,7 @@ nonisolated extension Ephemeral: SwiftProtobuf.Message, SwiftProtobuf._MessageIm
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .asset(let m) = current {v = m}
+          if case .asset(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -4131,7 +4131,7 @@ nonisolated extension Ephemeral: SwiftProtobuf.Message, SwiftProtobuf._MessageIm
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .location(let m) = current {v = m}
+          if case .location(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -4327,7 +4327,7 @@ nonisolated extension LinkPreview: SwiftProtobuf.Message, SwiftProtobuf._Message
         var hadOneofValue = false
         if let current = self.preview {
           hadOneofValue = true
-          if case .article(let m) = current {v = m}
+          if case .article(let m) = current {v = m; self.preview = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -4344,7 +4344,7 @@ nonisolated extension LinkPreview: SwiftProtobuf.Message, SwiftProtobuf._Message
         var hadOneofValue = false
         if let current = self.metaData {
           hadOneofValue = true
-          if case .tweet(let m) = current {v = m}
+          if case .tweet(let m) = current {v = m; self.metaData = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -4784,7 +4784,7 @@ nonisolated extension MessageEdit: SwiftProtobuf.Message, SwiftProtobuf._Message
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .text(let m) = current {v = m}
+          if case .text(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -4797,7 +4797,7 @@ nonisolated extension MessageEdit: SwiftProtobuf.Message, SwiftProtobuf._Message
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .composite(let m) = current {v = m}
+          if case .composite(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -4810,7 +4810,7 @@ nonisolated extension MessageEdit: SwiftProtobuf.Message, SwiftProtobuf._Message
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .multipart(let m) = current {v = m}
+          if case .multipart(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -5135,7 +5135,7 @@ nonisolated extension Attachment: SwiftProtobuf.Message, SwiftProtobuf._MessageI
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .asset(let m) = current {v = m}
+          if case .asset(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -5148,7 +5148,7 @@ nonisolated extension Attachment: SwiftProtobuf.Message, SwiftProtobuf._MessageI
         var hadOneofValue = false
         if let current = self.content {
           hadOneofValue = true
-          if case .cellAsset(let m) = current {v = m}
+          if case .cellAsset(let m) = current {v = m; self.content = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -5268,7 +5268,7 @@ nonisolated extension CellAsset: SwiftProtobuf.Message, SwiftProtobuf._MessageIm
         var hadOneofValue = false
         if let current = self.initialMetaData {
           hadOneofValue = true
-          if case .image(let m) = current {v = m}
+          if case .image(let m) = current {v = m; self.initialMetaData = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -5281,7 +5281,7 @@ nonisolated extension CellAsset: SwiftProtobuf.Message, SwiftProtobuf._MessageIm
         var hadOneofValue = false
         if let current = self.initialMetaData {
           hadOneofValue = true
-          if case .video(let m) = current {v = m}
+          if case .video(let m) = current {v = m; self.initialMetaData = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -5294,7 +5294,7 @@ nonisolated extension CellAsset: SwiftProtobuf.Message, SwiftProtobuf._MessageIm
         var hadOneofValue = false
         if let current = self.initialMetaData {
           hadOneofValue = true
-          if case .audio(let m) = current {v = m}
+          if case .audio(let m) = current {v = m; self.initialMetaData = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -5547,7 +5547,7 @@ nonisolated extension Asset: SwiftProtobuf.Message, SwiftProtobuf._MessageImplem
           var hadOneofValue = false
           if let current = _storage._status {
             hadOneofValue = true
-            if case .uploaded(let m) = current {v = m}
+            if case .uploaded(let m) = current {v = m; _storage._status = nil}
           }
           try decoder.decodeSingularMessageField(value: &v)
           if let v = v {
@@ -5645,7 +5645,7 @@ nonisolated extension Asset.Original: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.metaData {
           hadOneofValue = true
-          if case .image(let m) = current {v = m}
+          if case .image(let m) = current {v = m; self.metaData = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -5658,7 +5658,7 @@ nonisolated extension Asset.Original: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.metaData {
           hadOneofValue = true
-          if case .video(let m) = current {v = m}
+          if case .video(let m) = current {v = m; self.metaData = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -5671,7 +5671,7 @@ nonisolated extension Asset.Original: SwiftProtobuf.Message, SwiftProtobuf._Mess
         var hadOneofValue = false
         if let current = self.metaData {
           hadOneofValue = true
-          if case .audio(let m) = current {v = m}
+          if case .audio(let m) = current {v = m; self.metaData = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -5762,7 +5762,7 @@ nonisolated extension Asset.Preview: SwiftProtobuf.Message, SwiftProtobuf._Messa
         var hadOneofValue = false
         if let current = self.metaData {
           hadOneofValue = true
-          if case .image(let m) = current {v = m}
+          if case .image(let m) = current {v = m; self.metaData = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
